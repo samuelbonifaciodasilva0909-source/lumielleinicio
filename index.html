@@ -97,9 +97,18 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /*# sourceURL=elementor-pro-custom-fonts-inline-css */
 </style>
 <style>
+.elementor-element.elementor-element-df143ea > .e-con-inner {
+	display: flex;
+	flex-direction: column;
+	gap: 0;
+	width: 100%;
+}
+
 .lumielle-marquee {
 	overflow: hidden;
 	width: 100%;
+	margin: 0;
+	line-height: 0;
 }
 
 .lumielle-marquee .elementor-image-carousel {
@@ -108,21 +117,30 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 	width: max-content;
 	animation: lumielle-marquee-left 28s linear infinite;
 	will-change: transform;
+	gap: 2px;
 }
 
 .lumielle-marquee.is-reverse .elementor-image-carousel {
 	animation-name: lumielle-marquee-right;
 }
 
+.lumielle-marquee + .lumielle-marquee {
+	margin-top: 2px;
+}
+
 .lumielle-marquee .swiper-slide {
 	flex: 0 0 auto;
-	width: clamp(110px, 12vw, 230px);
+	width: clamp(110px, 10.2vw, 205px);
 }
 
 .lumielle-marquee .swiper-slide-image {
 	display: block;
 	width: 100%;
 	height: auto;
+}
+
+.lumielle-marquee .swiper-lazy-preloader {
+	display: none !important;
 }
 
 @keyframes lumielle-marquee-left {
@@ -968,7 +986,10 @@ Por  apenas <b>12x</b> de</h2>				</div>
 						return;
 					}
 
-					track.innerHTML += track.innerHTML;
+					const originalMarkup = track.innerHTML;
+					while (track.children.length < 24) {
+						track.innerHTML += originalMarkup;
+					}
 					track.dataset.cloned = "true";
 				});
 			</script>
