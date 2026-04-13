@@ -96,6 +96,45 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 
 /*# sourceURL=elementor-pro-custom-fonts-inline-css */
 </style>
+<style>
+.lumielle-marquee {
+	overflow: hidden;
+	width: 100%;
+}
+
+.lumielle-marquee .elementor-image-carousel {
+	display: flex;
+	flex-wrap: nowrap;
+	width: max-content;
+	animation: lumielle-marquee-left 28s linear infinite;
+	will-change: transform;
+}
+
+.lumielle-marquee.is-reverse .elementor-image-carousel {
+	animation-name: lumielle-marquee-right;
+}
+
+.lumielle-marquee .swiper-slide {
+	flex: 0 0 auto;
+	width: clamp(110px, 12vw, 230px);
+}
+
+.lumielle-marquee .swiper-slide-image {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+@keyframes lumielle-marquee-left {
+	from { transform: translate3d(0, 0, 0); }
+	to { transform: translate3d(-50%, 0, 0); }
+}
+
+@keyframes lumielle-marquee-right {
+	from { transform: translate3d(-50%, 0, 0); }
+	to { transform: translate3d(0, 0, 0); }
+}
+</style>
 <script src="js/jquery.min.js" id="jquery-core-js"></script>
 <script src="js/jquery-migrate.min.js" id="jquery-migrate-js"></script>
 <meta name="generator" content="WordPress 6.9.4">
@@ -406,7 +445,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				</div>
 				<div class="elementor-element elementor-element-d962973 elementor-widget elementor-widget-image-carousel" data-id="d962973" data-element_type="widget" data-e-type="widget" data-settings='{"slides_to_show":"5","slides_to_show_laptop":"4","slides_to_show_tablet":"3","slides_to_show_mobile":"2","navigation":"none","lazyload":"yes","autoplay_speed":0,"speed":9000,"image_spacing_custom":{"unit":"px","size":2,"sizes":[]},"autoplay":"yes","pause_on_hover":"yes","pause_on_interaction":"yes","infinite":"yes","image_spacing_custom_widescreen":{"unit":"px","size":"","sizes":[]},"image_spacing_custom_laptop":{"unit":"px","size":"","sizes":[]},"image_spacing_custom_tablet":{"unit":"px","size":"","sizes":[]},"image_spacing_custom_mobile":{"unit":"px","size":"","sizes":[]}}' data-widget_type="image-carousel.default">
 				<div class="elementor-widget-container">
-							<div class="elementor-image-carousel-wrapper swiper" role="region" aria-roledescription="carousel" aria-label="Carrossel de imagens" dir="ltr">
+							<div class="elementor-image-carousel-wrapper swiper lumielle-marquee" role="region" aria-roledescription="carousel" aria-label="Carrossel de imagens" dir="ltr" data-marquee="results-left">
 			<div class="elementor-image-carousel swiper-wrapper swiper-image-stretch" aria-live="off">
 								<div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 of 8"><figure class="swiper-slide-inner"><img class="swiper-slide-image swiper-lazy" data-src="images/LUMIELLE-PRV-1.webp" alt="LUMIELLE-PRV-1.webp"><div class="swiper-lazy-preloader"></div></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 of 8"><figure class="swiper-slide-inner"><img class="swiper-slide-image swiper-lazy" data-src="images/LUMIELLE-PRV-2.webp" alt="LUMIELLE-PRV-2.webp"><div class="swiper-lazy-preloader"></div></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 of 8"><figure class="swiper-slide-inner"><img class="swiper-slide-image swiper-lazy" data-src="images/LUMIELLE-PRV-3.webp" alt="LUMIELLE-PRV-3.webp"><div class="swiper-lazy-preloader"></div></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="4 of 8"><figure class="swiper-slide-inner"><img class="swiper-slide-image swiper-lazy" data-src="images/LUMIELLE-PRV-4.webp" alt="LUMIELLE-PRV-4.webp"><div class="swiper-lazy-preloader"></div></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="5 of 8"><figure class="swiper-slide-inner"><img class="swiper-slide-image swiper-lazy" data-src="images/LUMIELLE-PRV-5.webp" alt="LUMIELLE-PRV-5.webp"><div class="swiper-lazy-preloader"></div></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="6 of 8"><figure class="swiper-slide-inner"><img class="swiper-slide-image swiper-lazy" data-src="images/LUMIELLE-PRV-6.webp" alt="LUMIELLE-PRV-6.webp"><div class="swiper-lazy-preloader"></div></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="7 of 8"><figure class="swiper-slide-inner"><img class="swiper-slide-image swiper-lazy" data-src="images/LUMIELLE-PRV-7.webp" alt="LUMIELLE-PRV-7.webp"><div class="swiper-lazy-preloader"></div></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="8 of 8"><figure class="swiper-slide-inner"><img class="swiper-slide-image swiper-lazy" data-src="images/LUMIELLE-PRV-8.webp" alt="LUMIELLE-PRV-8.webp"><div class="swiper-lazy-preloader"></div></figure></div>			</div>
 							
@@ -415,7 +454,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 				</div>
 				<div class="elementor-element elementor-element-56bf315 elementor-widget elementor-widget-image-carousel" data-id="56bf315" data-element_type="widget" data-e-type="widget" data-settings='{"slides_to_show":"5","slides_to_show_laptop":"4","slides_to_show_tablet":"3","slides_to_show_mobile":"2","navigation":"none","lazyload":"yes","autoplay_speed":0,"speed":9000,"image_spacing_custom":{"unit":"px","size":2,"sizes":[]},"autoplay":"yes","infinite":"yes","image_spacing_custom_widescreen":{"unit":"px","size":"","sizes":[]},"image_spacing_custom_laptop":{"unit":"px","size":"","sizes":[]},"image_spacing_custom_tablet":{"unit":"px","size":"","sizes":[]},"image_spacing_custom_mobile":{"unit":"px","size":"","sizes":[]}}' data-widget_type="image-carousel.default">
 				<div class="elementor-widget-container">
-							<div class="elementor-image-carousel-wrapper swiper" role="region" aria-roledescription="carousel" aria-label="Carrossel de imagens" dir="rtl">
+							<div class="elementor-image-carousel-wrapper swiper lumielle-marquee is-reverse" role="region" aria-roledescription="carousel" aria-label="Carrossel de imagens" dir="rtl" data-marquee="results-right">
 			<div class="elementor-image-carousel swiper-wrapper swiper-image-stretch" aria-live="off">
 								<div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 of 8"><figure class="swiper-slide-inner"><img class="swiper-slide-image swiper-lazy" data-src="images/LUMIELLE-PRV-1-1.webp" alt="LUMIELLE-PRV-1-1.webp"><div class="swiper-lazy-preloader"></div></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 of 8"><figure class="swiper-slide-inner"><img class="swiper-slide-image swiper-lazy" data-src="images/LUMIELLE-PRV-2-1.webp" alt="LUMIELLE-PRV-2-1.webp"><div class="swiper-lazy-preloader"></div></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 of 8"><figure class="swiper-slide-inner"><img class="swiper-slide-image swiper-lazy" data-src="images/LUMIELLE-PRV-3-1.webp" alt="LUMIELLE-PRV-3-1.webp"><div class="swiper-lazy-preloader"></div></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="4 of 8"><figure class="swiper-slide-inner"><img class="swiper-slide-image swiper-lazy" data-src="images/LUMIELLE-PRV-4-1.webp" alt="LUMIELLE-PRV-4-1.webp"><div class="swiper-lazy-preloader"></div></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="5 of 8"><figure class="swiper-slide-inner"><img class="swiper-slide-image swiper-lazy" data-src="images/LUMIELLE-PRV-5-1.webp" alt="LUMIELLE-PRV-5-1.webp"><div class="swiper-lazy-preloader"></div></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="6 of 8"><figure class="swiper-slide-inner"><img class="swiper-slide-image swiper-lazy" data-src="images/LUMIELLE-PRV-6-1.webp" alt="LUMIELLE-PRV-6-1.webp"><div class="swiper-lazy-preloader"></div></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="7 of 8"><figure class="swiper-slide-inner"><img class="swiper-slide-image swiper-lazy" data-src="images/LUMIELLE-PRV-7-1.webp" alt="LUMIELLE-PRV-7-1.webp"><div class="swiper-lazy-preloader"></div></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="8 of 8"><figure class="swiper-slide-inner"><img class="swiper-slide-image swiper-lazy" data-src="images/LUMIELLE-PRV-8-1.webp" alt="LUMIELLE-PRV-8-1.webp"><div class="swiper-lazy-preloader"></div></figure></div>			</div>
 							
@@ -921,6 +960,16 @@ Por  apenas <b>12x</b> de</h2>				</div>
 					if (!image.getAttribute("src")) {
 						image.setAttribute("src", image.getAttribute("data-src"));
 					}
+				});
+
+				document.querySelectorAll("[data-marquee]").forEach((marquee) => {
+					const track = marquee.querySelector(".elementor-image-carousel");
+					if (!track || track.dataset.cloned === "true") {
+						return;
+					}
+
+					track.innerHTML += track.innerHTML;
+					track.dataset.cloned = "true";
 				});
 			</script>
 			<script src="js/hello-frontend.min.js" id="hello-theme-frontend-js"></script>
